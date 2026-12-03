@@ -1,0 +1,28 @@
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Thu, 03 Dec 2026 08:51:30 +0000
+Description: xenia-server, the web server and reverse proxy
+Label: Xenia
+Origin: Xenia
+Suite: stable
+MD5Sum:
+ f7a2e60e3c56f6b96ee1bf061ceadc1b             2108 main/binary-amd64/Packages
+ 74a454a986be3f50a3448004079ab1b8              929 main/binary-amd64/Packages.gz
+ dc1a9146ec37bc301f2550b0e3be08dd             2108 main/binary-arm64/Packages
+ 7e853c1c884ff8282ced8e1b2505fdc1              927 main/binary-arm64/Packages.gz
+SHA1:
+ 5cb273165ed5533f315d8eb85622ea16f1176c19             2108 main/binary-amd64/Packages
+ a7ce6e1db1e2e0ea3c3a6649a6758fc4103ddda5              929 main/binary-amd64/Packages.gz
+ 71348e35c2ed083875539f645adb172679b5e95e             2108 main/binary-arm64/Packages
+ 675469c4ae24b90298b956eb7360d07146e8f271              927 main/binary-arm64/Packages.gz
+SHA256:
+ 65bbce05f57a5a999d9ff3bdd65244837e46ff1669a878ba35917a8759689ba1             2108 main/binary-amd64/Packages
+ ea76dfe178f9a84b70a797a713c67073fb7da79de8a831865d0c25027eda7cd9              929 main/binary-amd64/Packages.gz
+ b43a31f8e06710f2b1df815d87e8535630ef105b2d39747c1919b38976be6c9b             2108 main/binary-arm64/Packages
+ 0d6518d7460a2881263c017ef22b961385a923260432937cae23668fed8bd73c              927 main/binary-arm64/Packages.gz
+SHA512:
+ 373f1230fa001b48d3cbf41b621357f9e05606aeb6bf8d336eb3df079944faa2db53cedfb2d9326d42cc23c67f144463752df88259f377078db3f01e6209674b             2108 main/binary-amd64/Packages
+ 8cd2f3a5ae2b7404983bd3338d60725ca2e3201b2a8d9b9aad6d16aa7645f0f51297d74485df35aaa00edcf0ccb6df756ce9dc76a2c8e6b78e3a007ee3253fe6              929 main/binary-amd64/Packages.gz
+ f6edde14da6b70469ce084cb94c2a00a148e922ac021f387a658607b0b7eb9d8a3c1ecdd0ccc13b3b650b60437b4e0bca0de0b8b27f785b688733f54776b57b1             2108 main/binary-arm64/Packages
+ 1dd1f2da5e1eca3928ccd0e0606ed7c0002f9f20d8de1d527b2168655a78b05cecfaadf54ea935ffe9e0f70541f51b658035ffe8b746d59bdbe832659f8974e7              927 main/binary-arm64/Packages.gz

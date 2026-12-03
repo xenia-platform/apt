@@ -1,0 +1,48 @@
+Package: xenia-server
+Architecture: arm64
+Version: 0.16.0
+Priority: optional
+Section: httpd
+Maintainer: Xenia <2877080+ofkindness@users.noreply.github.com>
+Installed-Size: 2780
+Depends: adduser
+Filename: pool/main/x/xenia-server/xenia-server_0.16.0_arm64.deb
+Size: 1031144
+MD5sum: 3e68694bfd0b8145d0b5ba524e0a0225
+SHA1: f97376492cbae78256b0d5950a716f70add9ab33
+SHA256: 06238c25df32d203020b564dd0e5d42bda377d55d3a322bc13c81e8fb8cf5307
+SHA512: 2269f65245ca39e1a84acddfb3f67bfa0215263c4a76883199736724a564dc6c8dbd276285f926a60a2544d3f8d03d81625f9e4a8d179f3d3d5c8d4a402b5770
+Homepage: https://xenia-platform.github.io
+Description: web server and reverse proxy, configured in JavaScript
+ Xenia serves static routes and files, proxies to upstream groups with
+ load balancing, health checks, WebSockets and a response cache, and
+ speaks TLS and HTTP/2. Its config is a JavaScript module, compiled into
+ an immutable snapshot that a reload swaps atomically.
+ .
+ This package runs it as a systemd service, as the user xenia, with the
+ example project in /etc/xenia.
+
+Package: xenia-server
+Architecture: arm64
+Version: 0.21.0
+Priority: optional
+Section: httpd
+Maintainer: Xenia <2877080+ofkindness@users.noreply.github.com>
+Installed-Size: 4256
+Depends: adduser
+Filename: pool/main/x/xenia-server/xenia-server_0.21.0_arm64.deb
+Size: 1579208
+MD5sum: 681ad68b9b7d504b7380459a1653fa8f
+SHA1: c2731ae5123912c58e5a33a020ece21ac0cb93a6
+SHA256: 45123a42c0e9c54c6a0c542d577768a47166f1b6bcb963d20fb8f978d78a6d7f
+SHA512: 0c69bcd9b2a5c0eb8e89303ae0a5dc2d5d3f63a24c7504729ba587a9dfcc03efa0987ee82a10fcf990115f386e11ce85deb4c04d1aea8ade737e99ead4781dad
+Homepage: https://xenia-server.org
+Description: web server and reverse proxy, configured in JavaScript
+ Xenia serves static routes and files, proxies to upstream groups with
+ load balancing, health checks, WebSockets and a response cache, and
+ speaks TLS and HTTP/2. Its config is a JavaScript module, compiled into
+ an immutable snapshot that a reload swaps atomically.
+ .
+ This package runs it as a systemd service, as the user xenia, with the
+ example project in /etc/xenia.
+
