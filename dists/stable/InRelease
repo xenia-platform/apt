@@ -1,0 +1,47 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64 arm64
+Codename: stable
+Components: main
+Date: Fri, 18 Dec 2026 13:00:27 +0000
+Description: xenia-server, the web server and reverse proxy
+Label: Xenia
+Origin: Xenia
+Suite: stable
+MD5Sum:
+ 36b058837079cb712fc3a04f44334d74             3156 main/binary-amd64/Packages
+ 297f3101080ab95d652934d921eaeac5             1124 main/binary-amd64/Packages.gz
+ f01267829a7303d8772feaa885d4a128             3156 main/binary-arm64/Packages
+ 1b8a937068ccad0888800abdba4ca908             1128 main/binary-arm64/Packages.gz
+SHA1:
+ 166bbe14104cac959e283eff76029267f67a44f5             3156 main/binary-amd64/Packages
+ 1e207830835215bc1bfcbffefb9b6f01e61e31f0             1124 main/binary-amd64/Packages.gz
+ a8a595d40a6d7327b54d49e6f22eb5e7bfa974f6             3156 main/binary-arm64/Packages
+ 12b7553035e4e861717db328d90d5d27efc1c829             1128 main/binary-arm64/Packages.gz
+SHA256:
+ 0c9d799f9bda3bc3865a1e3b4e5fed9afb2f8ae08fdadc8cab91c0a1a3b79b1a             3156 main/binary-amd64/Packages
+ 49ce1a1681b481b039a9bdad4bf11a59589f107a79a4255897c563aabbc0ad4a             1124 main/binary-amd64/Packages.gz
+ 9c0d6641467cc7bda28cc9ed7025f92b701e88d9a2822aa0ceb0bab35a198714             3156 main/binary-arm64/Packages
+ 37538807f723616ca729191ad01252464a8a6dfa38a6b68701ee52231586fc55             1128 main/binary-arm64/Packages.gz
+SHA512:
+ 58e0164cac1de334d4896cd44831c9bf24a63c83e2b52054757967f488a85b3619f8d17cf9f6ed7a2921ae1643b97ab613b2069c8f976ecc8ec26270f83e60a3             3156 main/binary-amd64/Packages
+ 93a3caa495ade60a2c777d7094fe82411409b48a76106f88d3ba232351e760e74fcef22a77593ca2c23b3d32f9191c6fb581815650f7f16d503478ed81c0aeb9             1124 main/binary-amd64/Packages.gz
+ bab7aec575f47231967d97efd6f021bfdeb2a298f887da152bd3516b43c79bfc51e378ed5b5d483c1b19a381a3daef036a5e23099f2901831b4cffd719dff064             3156 main/binary-arm64/Packages
+ c23a03a6f108f0a57bd11f7915937122756262ab0b94f1d2dd55cd57a3ecb9969323e449851d2703943de6d2e44ee04725e85adf9753ee3e0419e0e91024602a             1128 main/binary-arm64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEKPhscApHUzxlfgyUIxqbI8hOzEQFAmslLmsACgkQIxqbI8hO
+zEQA7hAAnSBY5dB6m9h2k1CDtzPs+A8qk0myTATuzL389xzgnzgYUFf7mF7ICeW6
+KMzHLIGBB/gWQn1uPz/oCjlPplYFjKi9Xb8rfQUw6vaP4d115BABENhsUeUUUhzU
+7SMqvmvpwc8RmpnAFlg5USJD1Bh4XdLyyiKbAeZh5ebifNyv1OEJTiNevDBBkgsx
++3gRSKYNl1xQeQPm8D4/SfT0xSlIPeNtcQNWYZi1kttJDfYDMQhplm74LfCWwvFy
+JMlXqdzGbPNIYNUxFJ18A5zv73OPaAcvrM36XxUgxNnCzqbC3duDErHVxeHltT2L
+1vlKCiulhPaD9Nf6ZxJEJvYqltBZwWgiBwRZEVmgc5k2LFMjMGHO6OJrPD49384I
+6WzQ58Kt0xq7Jl3GS5NdCrELaizOpo4sQHEncrwZESVdWokfHcd5nMy3k/nbF+Gq
++Ah4cWfqloeTAdAq6p8b2pkJQ4LsJZem+KEUmt+u9393l3EXphmaZVwF2Pyn4YvO
+HHxZ2Zn+jSMkGFhDamrLjMRHgdCsGKkaB/X09k65HsuGvTb2pxKaLdaQ9K7AKxyj
+ugUhOavZoL6mSFv3dKRcqr7ZNpWqNWMKBifGorTMSECNgr/l445pBoK8UTdnSRxQ
+yMSLNMTKgFaCW2qUbBE4MSS5vBPzL2e/lpgaIgnkIvek7XzBlpc=
+=oJRy
+-----END PGP SIGNATURE-----
